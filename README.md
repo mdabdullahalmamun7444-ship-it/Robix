@@ -1,0 +1,2 @@
+# Robix
+Mining app
